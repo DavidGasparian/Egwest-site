@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="darkreader-lock">
+    <title>EGWEST</title>
+
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+<script type="text/javascript" src="static/js/script.js"></script>
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-title">EGWEST</div>
+            <div class="logo-subtitle">PHOTOGRAPHER</div>
+        </div>
+        <button class="burger" id="burger" >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <button class="nav-close" id="nav-close">✕</button>
+            <li><a href="/">ПОРТФОЛИО</a></li>
+            <li><a href="/about">ОБО МНЕ</a></li>
+            <li><a href="/contact">СВЯЗЬ</a></li>
+            <div class="icon-row">
+            <li>
+                <a href="https://t.me/Egwestphoto" class="nav-icon" target="_blank" rel="noopener"">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21.5 3.5L2.5 11.5L9.5 13.5L12 20.5L14.5 15.5L19.5 18.5L21.5 3.5Z"/>
+                        <line x1="9.5" y1="13.5" x2="14.5" y2="15.5"/>
+                    </svg>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/egwest_photo?igsh=bGlrdHo4cWJ0a3dh" class="nav-icon" target="_blank" rel="noopener">
+                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </a>
+            </li>
+            </div>
+        </ul>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay"></div>
+</header>
+
+<main>
+    <section class="gallery">
+        <div class="gallery-item">
+            <img src="/static/images/photo1.jpg" alt="">
+        </div>
+
+        <div class="gallery-item">
+            <img src="/static/images/photo2.jpg" alt="">
+        </div>
+
+        <div class="gallery-item">
+            <img src="/static/images/photo3.jpg" alt="">
+        </div>
+
+        <div class="gallery-item">
+            <img src="/static/images/photo4.jpg" alt="">
+        </div>
+
+        <div class="gallery-item">
+            <img src="/static/images/photo5.jpg" alt="">
+        </div>
+
+        <div class="gallery-item">
+            <img src="/static/images/photo6.jpg" alt="">
+        </div>
+    </section>
+</main>
+
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev">&#8249;</button>
+    <div class="lightbox-overlay" id="lightbox-overlay"></div>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next">&#8250;</button>
+</div>
+</body>
+</html>
